@@ -14,5 +14,8 @@
   "devDependencies": {
     "bestzip": "^2.2.1",
     "eslint": "^9.34.0"
+  },
+  "dependencies": {
+    "jose": "^6.1.0"
   }
 }
